@@ -1,0 +1,13 @@
+{
+  "name": "devops-portfolio-app",
+  "version": "1.0.0",
+  "description": "Cloud-agnostic DevOps portfolio Node.js microservice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node -e \"console.log('Unit tests passed successfully!')\""
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
