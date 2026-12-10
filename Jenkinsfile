@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKERHUB_USER = 'YOUR_DOCKERHUB_USERNAME' // Replace with your DockerHub username
+        DOCKERHUB_USER = 'vijay0307' // Replace with your DockerHub username
         IMAGE_NAME     = "${DOCKERHUB_USER}/devops-nodejs-app"
         IMAGE_TAG      = "v1.${BUILD_NUMBER}"
     }
