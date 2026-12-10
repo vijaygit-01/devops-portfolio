@@ -9,6 +9,7 @@ app.get('/', (req, res) => {
   res.send(`
     <div style="font-family: sans-serif; text-align: center; margin-top: 60px;">
       <h1>AWS IaaS + Jenkins + Kubernetes DevOps Pipeline</h1>
+      <h2>This is the newer version for testing</h2>
       <p><strong>Version:</strong> ${APP_VERSION}</p>
       <p><strong>Served by Pod:</strong> ${os.hostname()}</p>
       <p><strong>Timestamp:</strong> ${new Date().toISOString()}</p>
